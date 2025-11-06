@@ -1,0 +1,1 @@
+ate onde eu consegui fazer deu certo kkkkk, o picker e os códigos php. soq quando vou cadastrar um usuário os dados não vão pra tabela do banco de dados :(
